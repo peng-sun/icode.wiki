@@ -1,5 +1,6 @@
 http://lintcode.com/en/problem/merge-k-sorted-lists/
 
+## MinHeap solution
 ```
 /**
  * Definition for ListNode.
