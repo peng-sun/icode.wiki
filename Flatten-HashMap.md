@@ -45,54 +45,74 @@ If your peer makes some progress with the recursive approach, and is stuck at so
 Watch out of cases when the key is an empty string or null. For instance, the input dictionary itself isn’t associated with any key. In that
 ```
 
+## Non-recursive solution
 ```
+public class MyPair {
+    String key;
+    Object value;
+
+    public MyPair(String key, Object value) {
+        this.key = key;
+        this.value = value;
+    }
+}
+
 import java.io.*;
 import java.util.*;
 
-class Solution {
-  class MyPair {
-    String key;
-    Object value;
-    
-    public MyPair(String key, Object value) {
-      this.key = key;
-      this.value = value;
-    }
-  }
-	
+public class Solution {
 
-  static HashMap<String, String> flattenDictionary(HashMap<String, Object> dict) {
-    // your code goes here
-    
-    HashMap<String, String> result = new HashMap<>();
-    
-    Queue<MyPair> queue = new LinkedList<>();
-    
-    MyPair p = new MyPair("", dict);
-    queue.offer(p);
 
-    while (queue.size()>0) {
-      MyPair e = queue.poll();
-      String k1 = e.key;
-      Map<String, Object> map = (Map<String, Object>) e.value;
-      for (String k : map.keySet()) {
-        if (!(map.get(k) instanceof String)) {
-          
-          String newKey = (k1=="") ? k : k1+"."+k;
-          queue.offer(new MyPair(newKey, map.get(k)));
+
+    static HashMap<String, String> flattenDictionary(HashMap<String, Object> dict) {
+        // your code goes here
+
+        HashMap<String, String> result = new HashMap<>();
+
+        Queue<MyPair> queue = new LinkedList<>();
+
+        MyPair p = new MyPair("", dict);
+        queue.offer(p);
+
+        while (queue.size()>0) {
+            MyPair e = queue.poll();
+            String k = e.key;
+            Map<String, Object> map = (Map<String, Object>) e.value;
+            for (String ck : map.keySet()) {
+                String flattenKey = (k=="") ? ck : k+"."+ck;
+                if (!(map.get(ck) instanceof String)) {
+
+                    queue.offer(new MyPair(flattenKey, map.get(ck)));
+                }
+                else {
+                    result.put(flattenKey, (String) map.get(ck));
+                }
+            }
+
         }
-        else {
-          result.put(k, (String) map.get(k));
-        }
-      }
-      
-      return result;
+        return result;
     }
-  }
 
-  public static void main(String[] args) {
+    public static void main(String[] args) {
 
-  }
+        HashMap<String,Object> map = new HashMap<>();
+
+        HashMap<String,Object> map2 = new HashMap<>();
+
+        HashMap<String,Object> map3 = new HashMap<>();
+
+        map3.put("d", "3");
+        map2.put("a", "2");
+        map2.put("b", "3");
+        map2.put("c", map3);
+
+        map.put("key1", "1");
+        map.put("key2", map2);
+
+        System.out.println(flattenDictionary(map));
+
+    }
 
 }
+
 ```
