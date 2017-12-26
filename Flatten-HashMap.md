@@ -36,6 +36,15 @@ Constraints:
 [output] Dictionary
 ```
 
+## Hint
+```
+Flatten a Dictionary
+If your peer cannot come up with a solution, ask them to analyze the input and see if they see a pattern.
+If still no progress, try to direct them toward a recursive approach.
+If your peer makes some progress with the recursive approach, and is stuck at some other point, try to give some hints regarding how keys of the dictionary could be manipulated.
+Watch out of cases when the key is an empty string or null. For instance, the input dictionary itself isn’t associated with any key. In that
+```
+
 ```
 import java.io.*;
 import java.util.*;
