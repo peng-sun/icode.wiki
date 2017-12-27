@@ -1,6 +1,7 @@
 
 http://www.lintcode.com/en/problem/minimum-path-sum/
 
+My solution 12/26/2017
 ```
 public class Solution {
     /*
