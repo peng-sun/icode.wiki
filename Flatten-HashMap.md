@@ -1,3 +1,5 @@
+https://www.pramp.com/challenge/AMypWAprdmUlaP2gPVLZ
+
 Flatten a Dictionary
 ```
 A dictionary is a type of data structure that is supported natively in all major interpreted languages such as JavaScript, Python, Ruby and PHP, where it’s known as an Object, Dictionary, Hash and Array, respectively. In simple terms, a dictionary is a collection of unique keys and their values. The values can typically be of any primitive type (i.e an integer, boolean, double, string etc) or other dictionaries (dictionaries can be nested). However, for this exercise assume that values are either an integer, a string or another dictionary.
@@ -77,6 +79,46 @@ Time Complexity: O(N), where N is the number of keys in the input dictionary. We
 
 Space Complexity: O(N) since the output dictionary is asymptotically as big as the input dictionary. We also store recursive calls in the execution stack which in the worst case scenario could be O(N), as well. The total is still O(N).
 
+## Recursive solution
+```
+import java.io.*;
+import java.util.*;
+
+class Solution {
+
+  static HashMap<String, String> flattenDictionary(HashMap<String, Object> dict) {
+    // your code goes here
+    
+    HashMap<String, String> result = new HashMap<>();
+    
+    fdHelper("", dict, result);
+    
+    return result;
+  }
+  
+  static void fdHelper(String k, Object v, HashMap<String, String> result) {
+    
+    if (!(v instanceof HashMap)) {
+      result.put(k, v.toString());
+      return;
+    }
+    
+    else {
+      Map<String, Object> m = (Map<String, Object>) v;
+      for (String nk : m.keySet()) {
+        
+        String flattenKey = (k == "") ? nk : (k + "." +nk);
+        fdHelper(flattenKey, m.get(nk), result);
+      }
+    }
+  }
+
+  public static void main(String[] args) {
+
+  }
+
+}
+```
 ## Non-recursive solution
 ```
 public class MyPair {
