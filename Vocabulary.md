@@ -1,3 +1,7 @@
+# Abbreviation
+- `i.e.` I usually say "that is", occasionally "eye-ee".
+- `e.g.` I always say "for example".
+
 # Symbols
 - () parentheses
 - [] Square brackets
