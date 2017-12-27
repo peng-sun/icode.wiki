@@ -8,4 +8,6 @@ Welcome to the icode wiki!
 ## DP
 [[Minimum Path Sum]]
 
+# [[Vocabulary]]
+
 # Reference
