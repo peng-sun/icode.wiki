@@ -1,8 +1,8 @@
 Welcome to the icode wiki!
 
-## Heap
-[[Merge K Sorted Lists ]]
 
+[[Merge K Sorted Lists (Heap solution) ]]
 
 [[Flatten HashMap]]
+
 # Reference
