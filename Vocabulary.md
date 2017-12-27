@@ -20,3 +20,4 @@
 - Occurrence 
 - Instantiate
 - Naive approach -- brute-force
+- `concatenate`
