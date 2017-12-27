@@ -1,3 +1,4 @@
+# Symbols
 - () parentheses
 - [] Square brackets
 - {} Curly braces/brackets
@@ -6,12 +7,12 @@
 - ' single quote / quotation mark
 - " double quote / quotation mark
 
-#Spelling 
+# Spelling 
 - Synchronized
 - Coordinate 
 
 
-#Pronunciation 
+# Pronunciation 
 - Occurrence 
 - Instantiate
 - Naive approach -- brute-force
