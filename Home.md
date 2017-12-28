@@ -11,3 +11,5 @@ Welcome to the icode wiki!
 # [[Vocabulary]]
 
 # Reference
+
+[[Algorithm]]
