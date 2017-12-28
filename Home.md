@@ -12,4 +12,4 @@ Welcome to the icode wiki!
 
 # Reference
 
-[[Algorithm]]
+# [[Algorithm]]
