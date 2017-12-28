@@ -9,13 +9,15 @@ input:  inputMatrix  = [ [1,    2,   3,  4,    5],
                          [16,  17,  18,  19,  20] ]
 
 output: [1, 2, 3, 4, 5, 10, 15, 20, 19, 18, 17, 16, 11, 6, 7, 8, 9, 14, 13, 12]
-```
+
 See the illustration below to understand better what a clockwise spiral order looks like.
 Clockwise spiral order
+
 Constraints:
 •	[time limit] 5000ms
 •	[input] array.array.integer inputMatrix
 o	1 ≤ inputMatrix[0].length ≤ 100
 o	1 ≤ inputMatrix.length ≤ 100
 •	[output] array.integer
+```
 
