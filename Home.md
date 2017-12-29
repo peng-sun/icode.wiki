@@ -13,3 +13,5 @@ Welcome to the icode wiki!
 # Reference
 
 # [[Algorithm]]
+
+# [[Java common code snippets]]
