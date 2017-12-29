@@ -20,8 +20,8 @@
 
 
 # Pronunciation 
-- Occurrence 
-- Instantiate
-- Naive approach -- brute-force
+- `occurrence` 
 - `concatenate`
 - `linear`
+- `instantiate`
+- `naive approach` -- `brute-force`
