@@ -24,3 +24,4 @@
 - Instantiate
 - Naive approach -- brute-force
 - `concatenate`
+- `linear`
