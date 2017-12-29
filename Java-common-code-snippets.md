@@ -2,8 +2,8 @@
 ## Integer related
 ```
 # int to string
-Integer.toString()
+String str = Integer.toString(123);
 
 # string to int
-Integer.parseInt()
+int num = Integer.parseInt("123");
 ```
