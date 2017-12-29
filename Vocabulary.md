@@ -11,6 +11,9 @@
 - ' single quote / quotation mark
 - " double quote / quotation mark
 
+# Operation
+- `%` modulo
+
 # Spelling 
 - Synchronized
 - Coordinate 
