@@ -8,6 +8,7 @@ class Solution {
   static int findBusiestPeriod(int[][] data) {
     // your code goes here
     
+    // ---UNDERSTANDING---
     // input:
     // each row: int[]
     //  row[0] -- timestamp
@@ -15,7 +16,7 @@ class Solution {
     //  row[2] -- 0 (exit) or 1 (enter)
     // return the timestamp when the mall has most visitor count inside
       
-    
+    // ---ANALYSIS----
     /*         [ [1487799425, 14, 1], 
                  [1487799425, 4,  0],
                  [1487799425, 2,  0],
