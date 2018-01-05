@@ -10,7 +10,7 @@ Welcome to the icode wiki!
 
 # [[Vocabulary]]
 
-# Reference
+# [[Reference]]
 
 # [[Algorithm]]
 
