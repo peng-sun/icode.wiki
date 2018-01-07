@@ -9,3 +9,8 @@ String str = String.valueOf(123);
 # string to int
 int num = Integer.parseInt("123");
 ```
+
+## HashMap
+```
+## increase map value by 1 without checking key existence
+map.put(key, map.getOrDefault(key, 0)+1);
