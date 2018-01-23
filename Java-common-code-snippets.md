@@ -10,6 +10,11 @@ String str = String.valueOf(123);
 int num = Integer.parseInt("123");
 ```
 
+```
+Integer[] arr = new Integer[]{1, 2, 3};
+List<Integer> list = new ArrayList(Arrays.asList(arr));
+```
+
 ## HashMap
 ```
 ## increase map value by 1 without checking key existence
