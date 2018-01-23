@@ -11,6 +11,7 @@ int num = Integer.parseInt("123");
 ```
 
 ```
+# array to list
 int[] arr = {1, 2, 3};
 List<Integer> list = new ArrayList(Arrays.asList(arr));
 ```
