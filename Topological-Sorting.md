@@ -19,11 +19,7 @@ public class Solution {
         HashMap<DirectedGraphNode, Integer> map = new HashMap();
         for (DirectedGraphNode node : graph) {
             for (DirectedGraphNode neighbor : node.neighbors) {
-                if (map.containsKey(neighbor)) {
-                    map.put(neighbor, map.get(neighbor) + 1);
-                } else {
-                    map.put(neighbor, 1); 
-                }
+                map.put(neighbor, map.getOrDefault(neighbor, 0) + 1);
             }
         }
         Queue<DirectedGraphNode> q = new LinkedList<DirectedGraphNode>();
