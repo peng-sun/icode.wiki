@@ -5,7 +5,7 @@
 - duplicates
 - negative
 - Return value for... 
- - error conditions.
+ -- error conditions.
 
 
 # String
