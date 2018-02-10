@@ -4,6 +4,7 @@
 - sorted
 - duplicates
 - negative
+- Return value for error conditions.
 
 
 # String
