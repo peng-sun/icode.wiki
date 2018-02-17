@@ -1,9 +1,10 @@
 
 
 # Array
-- sorted
-- duplicates
-- negative
+- sorted?
+- allow duplicates?
+- allow negative?
+- index 0 ~ n or 1 ~ n
 - Return value for... 
  -- error conditions.
 
