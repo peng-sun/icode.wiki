@@ -17,9 +17,9 @@ Things are queried and operated on together should be stored together, therefore
 - related data changes with differing volatility
 - referenced entity is a key entity used by many others
 
-## Normalize vs denormalized
+## Normalized vs denormalized
 
-| Normalize | Denormalized |
+| Normalized | Denormalized |
 | --- | --- |
 | - Save `space` | - More space |
 | - Requires multiple `reads` |  - Reduces reads |
