@@ -17,6 +17,21 @@ Things are queried and operated on together should be stored together, therefore
 - related data changes with differing volatility
 - referenced entity is a key entity used by many others
 
+## Normalize vs denormalized
+
+### Normalize
+- Save space
+- Requires multiple reads
+- Doesn't align with classes/objects
+- Typically provides faster write speed.
+
+### Denormalized
+- More space
+- Reduced reads
+- Align with classes/objects
+- Requires updates in multiple places
+- Typically provides faster read speed
+
 ## Tree Modeling
 
 [Model Tree Structures in MongoDB](https://docs.mongodb.com/manual/tutorial/model-tree-structures/)
