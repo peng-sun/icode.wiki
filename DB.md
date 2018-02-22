@@ -22,13 +22,13 @@ Things are queried and operated on together should be stored together, therefore
 ### Normalize
 - Save `space`
 - Requires multiple `reads`
-- Doesn't `align with classes/objects`
-- Less writes for `update`
+- Doesn't align with classes/objects
+- Less `writes` for update
 - Typically provides faster `write` speed.
 
 ### Denormalized
 - More space
-- Reduced reads
+- Reduces reads
 - Align with classes/objects
 - Requires updates in multiple places
 - Typically provides faster read speed
