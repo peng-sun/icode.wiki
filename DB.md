@@ -22,17 +22,17 @@ Things are queried and operated on together should be stored together, therefore
 |    Normalize  | Denormalized  |
 | ------------- |:-------------:|
 | - Save `space`| - More space  |
-|- Requires multiple `reads` |  - Reduces reads |
-- Doesn't align with classes/objects
-- Less `writes` for update
-- Typically provides faster write speed.
+| - Requires multiple `reads` |  - Reduces reads |
+| - Doesn't align with classes/objects | - Align with classes/objects |
+| - Less `writes` for update | - Requires updates in multiple places |
+| - Typically provides faster write speed. | - Typically provides faster read speed |
+
 
 ### 
 
 
-- Align with classes/objects
-- Requires updates in multiple places
-- Typically provides faster read speed
+
+
 
 ## Tree Modeling
 
