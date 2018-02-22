@@ -19,15 +19,15 @@ Things are queried and operated on together should be stored together, therefore
 
 ## Normalize vs denormalized
 
-### Normalize
-- Save `space`
+|| Normalize || Denormalized ||
+| - Save `space` | - More space |
 - Requires multiple `reads`
 - Doesn't align with classes/objects
 - Less `writes` for update
 - Typically provides faster write speed.
 
-### Denormalized
-- More space
+### 
+
 - Reduces reads
 - Align with classes/objects
 - Requires updates in multiple places
