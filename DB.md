@@ -24,7 +24,7 @@ Things are queried and operated on together should be stored together, therefore
 - Requires multiple `reads`
 - Doesn't align with classes/objects
 - Less `writes` for update
-- Typically provides faster `write` speed.
+- Typically provides faster write speed.
 
 ### Denormalized
 - More space
