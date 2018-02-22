@@ -8,6 +8,9 @@ Relational database is DB engine to enforce the schema, NoSQL DB is the develope
 # Modeling
 [Modeling Data for NoSQL Document Databases](https://www.youtube.com/watch?v=-o_VGpJP-Q0)
 
+## Embedding vs Referencing
+Things are queried and operated on together should be stored together, therefore embedding is a really good kind of use case.
+
 ## Tree Modeling
 
 [Model Tree Structures in MongoDB](https://docs.mongodb.com/manual/tutorial/model-tree-structures/)
